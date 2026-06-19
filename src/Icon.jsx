@@ -7,15 +7,34 @@ export function Icon({
     color = "inherit",
     className = ""
 }) {
+    if (!name) return null;
+
+    const allowed = ["filled", "outlined", "round", "sharp", "two-tone"];
+
+    const safeType = (styleType || "outlined").toLowerCase();
+    const type = allowed.includes(safeType) ? safeType : "outlined";
+
+    if (process.env.NODE_ENV === "development" && !allowed.includes(safeType)) {
+        console.warn(`[Icon] Unknown styleType: ${styleType}`);
+    }
+
     const classes = [
-        "material-icons",
-        styleType.toLowerCase() === "outlined" && "material-icons-outlined",
-        styleType === "round" && "material-icons-round",
-        styleType === "sharp" && "material-icons-sharp",
-        styleType === "two-tone" && "material-icons-two-tone",
+        type === "filled" && "material-icons",
+        type === "outlined" && "material-icons-outlined",
+        type === "round" && "material-icons-round",
+        type === "sharp" && "material-icons-sharp",
+        type === "two-tone" && "material-icons-two-tone",
         className
-    ].filter(Boolean).join(" ");
-    return(
-        <span className={classes} style={{fontSize:size, color}}>{name}</span>
-    )
+    ]
+    .filter(Boolean)
+    .join(" ");
+
+    return (
+        <span
+            className={classes}
+            style={{ fontSize: size, color }}
+        >
+            {name}
+        </span>
+    );
 }

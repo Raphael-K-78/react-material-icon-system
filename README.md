@@ -12,6 +12,7 @@ npm install react-material-icon-system
 
 ```jsx
 import { Icon } from "react-material-icon-system";
+import "react-material-icon-system/style.css";
 
 function App() {
     return <Icon name="home" />;
