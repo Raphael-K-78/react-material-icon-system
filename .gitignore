@@ -3,7 +3,7 @@ node_modules/
 
 # Build
 dist/
-
+*.tgz
 # Logs
 logs
 *.log
