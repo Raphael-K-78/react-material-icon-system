@@ -1,6 +1,6 @@
 {
   "name": "react-material-icon-system",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "Raphaël KONDRATIUK",
   "license": "MIT",
   "homepage": "https://github.com/Raphael-K-78/react-material-icon-system",
@@ -29,7 +29,6 @@
   "files": [
     "dist"
   ],
-  
   "peerDependencies": {
     "react": "^18 || ^19",
     "react-dom": "^18 || ^19"
@@ -37,5 +36,4 @@
   "scripts": {
     "build": "vite build"
   }
-  
 }
