@@ -1,12 +1,25 @@
 {
   "name": "react-material-icon-system",
   "version": "1.0.0",
+  "keywords": [
+    "react",
+    "icon",
+    "icons",
+    "material-icons",
+    "google-icons",
+    "material-design",
+    "ui",
+    "component",
+    "react-component",
+    "design-system"
+  ],
   "type": "module",
   "main": "./dist/index.js",
   "module": "./dist/index.js",
   "files": [
     "dist"
   ],
+  
   "peerDependencies": {
     "react": "^18 || ^19",
     "react-dom": "^18 || ^19"
@@ -14,4 +27,5 @@
   "scripts": {
     "build": "vite build"
   }
+  
 }
