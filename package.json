@@ -1,6 +1,16 @@
 {
   "name": "react-material-icon-system",
   "version": "1.0.0",
+  "author": "Raphaël KONDRATIUK",
+  "license": "MIT",
+  "homepage": "https://github.com/Raphael-K-78/react-material-icon-system",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Raphael-K-78/react-material-icon-system.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ton-pseudo/react-material-icon-system/issues"
+  },
   "keywords": [
     "react",
     "icon",
